@@ -1,1 +1,14 @@
-An app aims to improve the efficiency of knowledge acquisition!
+![app logo](https://github.com/liqiu0202/ebook/blob/main/resources/quickread_logo.jpg)
+# QuickRead：快速阅读，精简掌握 
+
+QuickRead - 一款提升知识获取效率的阅读工具
+
+QuickRead是一款创新的阅读应用，旨在帮助用户迅速掌握书本的精髓。我们的专业团队通过对各类书籍进行精心总结与梳理，为您提供清晰、简洁的内容提要，让您在短时间内了解书本的核心思想。
+
+功能亮点：
+
+* 海量图书资源：QuickRead涵盖了各个领域的热门书籍，包括经典文学、商业管理、心理学、科技创新等领域，满足您的多样化阅读需求。
+
+* 精选内容总结：我们的专业团队为您精选出书籍的关键信息，包括主要观点、论述逻辑、实践建议等，让您轻松了解书本精髓。
+
+* 个性化推荐：QuickRead根据您的阅读喜好和浏览记录，为您推荐相似主题和热门书籍，让您轻松发现更多感兴趣的内容
